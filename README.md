@@ -11,3 +11,9 @@ From `canvas_execution.js`. Can of course be modified if you want your own custo
 ![](screenshots/squid.png)
 
 From `squidward_community_college_canvas.js`.
+
+
+
+![](screenshots/gpt.png)
+
+From `chatgpt_meme_background.js` and `gpt_pathetic.js`.
